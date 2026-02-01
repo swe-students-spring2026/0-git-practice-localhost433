@@ -19,3 +19,8 @@ I like this artice because I sometimes catch myself having written out a certain
 rethinking I have tried to make small changes to force my logic to produce the right output and that was simply driven by a desire 
 not to delete mey code. The article mentions this in the context of reusing code and how that constricts ones ability to rethink which applies 
 moreso to large codebases, but in principle has happened to me a bunch on a smaller scale. 
+
+## Comment from Abir Mahmood
+
+I liked this article because sometimes I write code that’s just wrong and don’t want to delete it.  
+Instead, I try to fix it with small changes, but that can make things messy. The article reminds me it’s okay to delete code and start fresh. 
